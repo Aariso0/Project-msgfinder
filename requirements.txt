@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+celery
+redis
+python-dotenv
+pydantic-settings
+onnxruntime
+torch
+numpy
+pytest
+
