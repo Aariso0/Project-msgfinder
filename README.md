@@ -177,8 +177,8 @@ Contacts **not on the allowlist are completely ignored** — no accidental repli
 
 ## 🔮 Roadmap
 
-- [x] WhatsApp chat export parser
-- [x] Custom PyTorch classifier + ONNX export
+- [ ] WhatsApp chat export parser
+- [ ] Custom PyTorch classifier + ONNX export
 - [ ] Obsidian vault reader & knowledge injection
 - [ ] Live conversation mode (voice → reply)
 - [ ] Per-contact reply style personalisation
